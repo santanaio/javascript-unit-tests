@@ -1,37 +1,43 @@
-# Projeto javaScript Unit Tests
+<p align="center">
+  <img src="https://cdn.simpleicons.org/jest/8B5CF6" width="96" alt="JavaScript Unit Tests">
+</p>
 
-Este projeto tem como objetivo desenvolver funções que resolvem desafios de lógica utilizando JavaScript. Além disso, são criados testes automatizados para validar o funcionamento correto das funções.
+<h1 align="center">JavaScript Unit Tests</h1>
 
-## Instalação
+<p align="center">
 
-1. Certifique-se de ter o Node.js instalado em seu computador.
-2. Clone este repositório
-3. Acesse o diretório do projeto: `cd javaScript-unit-tests`
-4. Instale as dependências do projeto: `npm install`
+![linguagem](https://img.shields.io/badge/linguagem-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![stack](https://img.shields.io/badge/stack-Jest-C21325?logo=jest&logoColor=white)
+![status](https://img.shields.io/badge/status-concluído-2EA44F)
+
+</p>
+
+> Desafios de lógica em JavaScript com testes unitários escritos em Jest.
+
+> [!NOTE]
+> Projeto desenvolvido durante o curso de Desenvolvimento Web da [Trybe](https://www.betrybe.com/). Veja todos os projetos do curso em [trybe-learning](https://github.com/antonioclp/trybe-learning).
+
+## Requisitos
+
+- Node.js 16 ou superior
+- npm
+
+## Como executar
+
+```bash
+git clone https://github.com/antonioclp/javascript-unit-tests.git
+cd javascript-unit-tests
+npm install
+```
 
 ## Testes
 
-O projeto utiliza o framework de testes Jest para criar e executar os testes automatizados. Os testes estão localizados no diretório `tests`.
-
-Para executar os testes, utilize o seguinte comando:
-
-```
+```bash
 npm test
 ```
 
-## Configuração do ESLint
+## Autoria
 
-O projeto utiliza a configuração "trybe-fundamentals" do ESLint, que é uma configuração específica da Trybe para projetos do módulo de fundamentos.
+Desenvolvido por **Antonio Santana**.
 
-## Estrutura do Projeto
-
-A estrutura de diretórios do projeto é a seguinte:
-
-```
-.
-├── index.js              # Arquivo principal com as funções
-├── tests/                # Arquivos de teste
-├── .eslintrc.json        # Configuração do ESLint
-├── package.json          # Dependências e scripts
-└── README.md             # Documentação do projeto
-```
+[LinkedIn](https://www.linkedin.com/in/antoniosgn/) · [GitHub](https://github.com/antonioclp)
